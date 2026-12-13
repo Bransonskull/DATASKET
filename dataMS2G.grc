@@ -1,6 +1,6 @@
 options:
   parameters:
-    author: Branson
+    author: BART
     catch_exceptions: 'True'
     category: '[GRC Hier Blocks]'
     cmake_opt: ''
